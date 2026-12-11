@@ -46,3 +46,16 @@ DDay/
     ├── DDayWidget.swift     # 타임라인, 위젯 뷰, 번들
     └── SelectDDayIntent.swift # 위젯에서 디데이 선택
 ```
+
+## 폰만 있을 때: Scriptable 버전
+Mac 없이 아이폰에서 바로 쓰는 방법. 무료 앱 [Scriptable](https://apps.apple.com/app/scriptable/id1405459188)로 같은 위젯을 띄웁니다.
+
+1. Scriptable 설치 → `+` → `Scriptable/dday-widget.js` 내용 붙여넣기 → 이름 `디데이`
+2. 홈 화면 편집 → 위젯 추가 → Scriptable → 위젯 편집에서 Script `디데이`, Parameter 입력
+
+Parameter 형식: `제목|날짜|이모지|색상|옵션`
+- `제주 여행|2027-03-15|✈️|sky`
+- `엄마 생일|1965-05-08|🎂|coral|매년`
+- `사귄 날|2026-02-14|💖|lavender|기념일`
+
+색상: `coral` `sky` `mint` `lavender` `lemon` `night` · 옵션: 비움(D-N) / `매년` / `기념일`
